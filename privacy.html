@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi / Privacy Policy — Clipping Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Kebijakan Privasi — Clipping Studio</h1>
+  <nav><a href="index.html">Clipping Studio</a> · <a href="#id">Bahasa Indonesia</a> · <a href="#en">English</a></nav>
+  <p class="muted">Berlaku sejak 13 Desember 2026 · Effective 13 December 2026</p>
+</header>
+
+<section id="id" lang="id">
+  <h2>Apa itu Clipping Studio</h2>
+  <p>Clipping Studio adalah aplikasi pribadi yang berjalan <strong>di komputer Mac pemiliknya sendiri</strong>.
+  Aplikasi ini memotong video menjadi video pendek, lalu mengunggahnya ke channel YouTube milik pemilik aplikasi dan
+  menampilkan statistiknya. Aplikasi ini tidak punya server, tidak punya akun pengguna, dan tidak dipakai oleh orang lain.</p>
+
+  <h2>Data Google yang diakses dan untuk apa</h2>
+  <p>Saat sebuah channel YouTube disambungkan, aplikasi meminta dua izin:</p>
+  <table>
+    <tr><th>Izin</th><th>Dipakai untuk</th></tr>
+    <tr><td><code>https://www.googleapis.com/auth/youtube</code></td>
+      <td>membaca nama, @handle, dan foto channel; mengunggah video sebagai <strong>privat dengan jam tayang</strong>
+      yang dipilih pemilik; mengubah judul, deskripsi, tag, atau jam tayang video yang diunggah aplikasi ini; menghapus
+      video yang diunggah aplikasi ini bila pemilik memintanya; membaca status video tersebut (diproses, terjadwal,
+      tayang, ditolak)</td></tr>
+    <tr><td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td>
+      <td>membaca statistik video yang diunggah aplikasi ini (tayangan, suka, durasi tonton, pelanggan) untuk halaman
+      Statistik</td></tr>
+  </table>
+  <p>Aplikasi hanya menyentuh video yang diunggahnya sendiri. Aplikasi tidak membaca komentar, pesan, daftar
+  pelanggan, atau data akun Google lainnya.</p>
+
+  <h2>Di mana data disimpan</h2>
+  <ul>
+    <li>Semua data (info channel, daftar unggahan, statistik) disimpan dalam database lokal di Mac pemilik.</li>
+    <li>Token akses Google disimpan di <strong>Keychain macOS</strong>, tidak di database, berkas log, atau cadangan.</li>
+    <li>Data tidak dikirim ke server milik pembuat aplikasi (tidak ada), tidak dijual, tidak dibagikan ke pihak ketiga,
+    dan tidak dipakai untuk iklan. Pemrosesan AI dijalankan secara lokal di Mac yang sama.</li>
+    <li>Satu-satunya pihak luar yang menerima data adalah Google/YouTube sendiri, lewat YouTube API, untuk melakukan
+    tindakan di atas.</li>
+  </ul>
+  <p>Penggunaan dan pemindahan informasi yang diterima dari Google API oleh Clipping Studio mematuhi
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Kebijakan Data Pengguna Layanan Google API</a>,
+  termasuk persyaratan Penggunaan Terbatas (Limited Use).</p>
+
+  <h2>Layanan YouTube API</h2>
+  <p>Clipping Studio menggunakan Layanan YouTube API. Dengan menyambungkan channel, Anda juga terikat pada
+  <a href="https://www.youtube.com/t/terms">Persyaratan Layanan YouTube</a> dan
+  <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
+
+  <h2>Mencabut izin dan menghapus data</h2>
+  <ul>
+    <li>Di aplikasi: halaman <strong>Channel</strong> → <strong>Putuskan</strong>. Token dihapus dari Keychain dan
+    izinnya dicabut di Google.</li>
+    <li>Kapan saja lewat <a href="https://myaccount.google.com/permissions">Izin akun Google</a>.</li>
+    <li>Menghapus folder data aplikasi di Mac menghapus seluruh data lokal. Video yang sudah diunggah tetap ada di
+    YouTube sampai dihapus pemilik channel.</li>
+  </ul>
+
+  <h2>Kontak</h2>
+  <p>Pertanyaan tentang kebijakan ini: <a href="https://github.com/adityanrrhmn/adityanrrhmn.github.io/issues">GitHub Issues</a>.</p>
+</section>
+
+<section id="en" lang="en">
+  <h2>What Clipping Studio is</h2>
+  <p>Clipping Studio is a personal application that runs <strong>on its owner's own Mac</strong>. It cuts videos into
+  short-form videos, uploads them to the owner's own YouTube channels, and shows their statistics. It has no server,
+  no user accounts, and is not used by anyone else.</p>
+
+  <h2>Google data accessed and why</h2>
+  <p>When a YouTube channel is connected, the app requests two scopes:</p>
+  <table>
+    <tr><th>Scope</th><th>Used to</th></tr>
+    <tr><td><code>https://www.googleapis.com/auth/youtube</code></td>
+      <td>read the channel's name, @handle and picture; upload videos as <strong>private with a scheduled publish
+      time</strong> chosen by the owner; change the title, description, tags or publish time of videos uploaded by
+      this app; delete videos uploaded by this app when the owner asks; read the status of those videos (processing,
+      scheduled, published, rejected)</td></tr>
+    <tr><td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td>
+      <td>read statistics of videos uploaded by this app (views, likes, watch time, subscribers) for the Statistics
+      page</td></tr>
+  </table>
+  <p>The app only touches videos it uploaded itself. It does not read comments, messages, subscriber lists, or any
+  other Google account data.</p>
+
+  <h2>Where data is stored</h2>
+  <ul>
+    <li>All data (channel info, uploads, statistics) is stored in a local database on the owner's Mac.</li>
+    <li>Google access tokens are stored in the <strong>macOS Keychain</strong>, never in the database, log files, or backups.</li>
+    <li>Data is not sent to any server of the app's developer (there is none), not sold, not shared with third
+    parties, and not used for advertising. AI processing runs locally on the same Mac.</li>
+    <li>The only outside party that receives data is Google/YouTube itself, through the YouTube API, to perform the
+    actions above.</li>
+  </ul>
+  <p>Clipping Studio's use and transfer of information received from Google APIs will adhere to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+  including the Limited Use requirements.</p>
+
+  <h2>YouTube API Services</h2>
+  <p>Clipping Studio uses YouTube API Services. By connecting a channel you also agree to the
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>Revoking access and deleting data</h2>
+  <ul>
+    <li>In the app: <strong>Channel</strong> page → <strong>Disconnect</strong>. The token is removed from the
+    Keychain and revoked at Google.</li>
+    <li>At any time via <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</li>
+    <li>Deleting the app's data folder on the Mac removes all local data. Videos already uploaded stay on YouTube
+    until the channel owner deletes them.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="https://github.com/adityanrrhmn/adityanrrhmn.github.io/issues">GitHub Issues</a>.</p>
+</section>
+</main>
+</body>
+</html>
